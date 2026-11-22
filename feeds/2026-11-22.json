@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-22",
+  "generated_at": "2026-11-22T12:56:30.922002+00:00",
+  "count": 10,
+  "items": [
+    {
+      "id": "6b02bdd54c38a5c59392",
+      "url": "https://upstash.com/blog/realtime-code-sharing",
+      "title": "Realtime Code Sharing with Upstash Redis | Upstash Blog",
+      "summary": "Upstash Redis offers a scalable and flexible solution for real-time code sharing, with low latency and out-of-the-box features.",
+      "tags": [
+        "realtime code sharing",
+        "upstash redis",
+        "redis",
+        "async python",
+        "programming",
+        "upstash blog",
+        "redis sdk",
+        "authjs dev"
+      ],
+      "score": 0.7798784117320698,
+      "scraped_at": "2026-11-22T10:03:00.429000+00:00"
+    },
+    {
+      "id": "6afecadb1257a14a67e2",
+      "url": "https://www.tigerdata.com/blog/we-built-three-memory-systems-most-expressive-wasnt-most-useful",
+      "title": "We built three memory systems. The most expressive one wasn’t the most useful. | Tiger Data",
+      "summary": "We built three memory systems for agents, but the most expressive one wasn't useful.",
+      "tags": [
+        "memory",
+        "agents",
+        "memory systems",
+        "expressiveness",
+        "usefulness",
+        "agent memory",
+        "tiger data",
+        "async python"
+      ],
+      "score": 0.42582344105477726,
+      "scraped_at": "2026-11-19T10:09:30.252000+00:00"
+    },
+    {
+      "id": "6afea18a362b41b6ebdf",
+      "url": "https://planetscale.com/blog/shard-groups-the-unit-of-co-location",
+      "title": "Shard design doesn't start from your tables — PlanetScale",
+      "summary": "Shard group design starts from queries, not tables. Identify key columns and group tables with those columns.",
+      "tags": [
+        "shard groups",
+        "database design",
+        "query patterns",
+        "table relationships",
+        "database optimization",
+        "sql indexing",
+        "planetscale",
+        "async python"
+      ],
+      "score": 0.4254888258471645,
+      "scraped_at": "2026-11-19T07:13:13.432000+00:00"
+    },
+    {
+      "id": "6afecfbe56ddf594a03c",
+      "url": "https://vercel.com/customers/how-zapier-turns-ideas-into-working-software-in-hours-with-vercel",
+      "title": "How Zapier turns ideas into working software in hours with Vercel | Customers | Vercel",
+      "summary": "Zapier turns ideas into working software in hours with Vercel, a web experience platform.",
+      "tags": [
+        "async python",
+        "vercel",
+        "customers",
+        "software",
+        "zapier",
+        "web experiences",
+        "security guardrails"
+      ],
+      "score": 0.42485988675228975,
+      "scraped_at": "2026-11-19T10:30:21.481000+00:00"
+    },
+    {
+      "id": "6afed1688044daa527dd",
+      "url": "https://upstash.com/blog/in-app-announcement-react-native",
+      "title": "In-app Announcements with Serverless Redis and React Native | Upstash Blog",
+      "summary": "In this blog post, we will develop a mobile application to show how to send announcements to the users with serverless Redis. We will use React Native to develop a mobile application and Upstash for a serverless Redis.",
+      "tags": [
+        "async python",
+        "react native",
+        "upstash",
+        "serverless redis",
+        "mobile app",
+        "announcement",
+        "in-app announcements"
+      ],
+      "score": 0.4235054164669169,
+      "scraped_at": "2026-11-19T10:37:28.365000+00:00"
+    },
+    {
+      "id": "6b02b9f5437a971dfc9e",
+      "url": "https://upstash.com/blog/context7-quality",
+      "title": "Inside Context7's Quality Stack | Upstash Blog",
+      "summary": "Context7 provides up-to-date documentation context for LLMs and AI coding assistants.",
+      "tags": [
+        "context7",
+        "quality stack",
+        "llm",
+        "ai",
+        "documentation",
+        "context"
+      ],
+      "score": 0.3007353436044589,
+      "scraped_at": "2026-11-22T09:46:28.485000+00:00"
+    },
+    {
+      "id": "6b02bcea151af334e15d",
+      "url": "https://blog.cloudflare.com/civil-society-automation/",
+      "title": "Building for good: How civil society organizations are automating on Cloudflare | Cloudflare Blog",
+      "summary": "Civil society organizations are leveraging AI to automate their work, with Cloudflare providing developer services and insights to support their efforts.",
+      "tags": [
+        "civil society",
+        "automation",
+        "cloudflare",
+        "non-profit",
+        "ai",
+        "security",
+        "impact"
+      ],
+      "score": 0.29858179410480745,
+      "scraped_at": "2026-11-22T09:59:05.186000+00:00"
+    },
+    {
+      "id": "6afed0686c5a08263a33",
+      "url": "https://planetscale.com/blog/author/rohit",
+      "title": "Posts by Rohit Nayak — PlanetScale",
+      "summary": "Vitess team announces sharded Postgres support",
+      "tags": [
+        "vitess",
+        "sharded postgres",
+        "postgresql",
+        "database",
+        "tech news"
+      ],
+      "score": 0.28947611281950025,
+      "scraped_at": "2026-11-19T10:33:11.602000+00:00"
+    },
+    {
+      "id": "6b0169ad6788ddfa88aa",
+      "url": "https://blog.cloudflare.com/author/chase-catelli/",
+      "title": "Chase Catelli - Cloudflare Blog",
+      "summary": "Cloudflare expands Logpush, multi-account governance, and platform limits to all accounts after pledging to eliminate two-tier product access.",
+      "tags": [
+        "cloudflare",
+        "logpush",
+        "multi-account governance",
+        "platform limits",
+        "two-tier product access",
+        "life at cloudflare"
+      ],
+      "score": 0.27848446601145965,
+      "scraped_at": "2026-11-21T09:51:41.269000+00:00"
+    },
+    {
+      "id": "6b0167fddeacdad698b7",
+      "url": "https://upstash.com/blog/strapi-rest-caching",
+      "title": "Speed up Strapi Apps with Caching | Upstash Blog",
+      "summary": "Implement caching in Strapi application using Upstash Redis to improve performance.",
+      "tags": [
+        "strapi",
+        "rest caching",
+        "upstash",
+        "redis",
+        "performance optimization",
+        "caching in strapi",
+        "strapi plugin",
+        "rest-cache plugin"
+      ],
+      "score": 0.2763427096793726,
+      "scraped_at": "2026-11-21T09:44:29.061000+00:00"
+    }
+  ]
+}
