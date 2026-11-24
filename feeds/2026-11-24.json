@@ -1,0 +1,182 @@
+{
+  "date": "2026-11-24",
+  "generated_at": "2026-11-24T15:25:56.664429+00:00",
+  "count": 10,
+  "items": [
+    {
+      "id": "6b0583cdae6c588734b0",
+      "url": "https://upstash.com/blog/powering-oss-alternative-to-linktree",
+      "title": "Building an open-source alternative to LinkTree with Astro, Upstash and GitHub | Upstash Blog",
+      "summary": "itsmy.fyi is built with Upstash, Astro, GitHub, and Edgio to provide an open-source alternative to LinkTree.",
+      "tags": [
+        "async python",
+        "programming",
+        "oss",
+        "linktree",
+        "linktree alternative",
+        "upstash",
+        "astro",
+        "github"
+      ],
+      "score": 0.7826745383292987,
+      "scraped_at": "2026-11-24T12:32:12.946000+00:00"
+    },
+    {
+      "id": "6b058045d2279fac3c24",
+      "url": "https://planetscale.com/blog/why-you-shouldnt-do-app-level-sharding",
+      "title": "Why you shouldn't do application-level sharding — PlanetScale",
+      "summary": "Application-level sharding is a flawed approach that can lead to issues with data consistency and coordination.",
+      "tags": [
+        "application-level sharding",
+        "sharding",
+        "planetscale",
+        "async python",
+        "programming"
+      ],
+      "score": 0.7744102300003807,
+      "scraped_at": "2026-11-24T12:17:09.097000+00:00"
+    },
+    {
+      "id": "6b016677e8a51bdc204a",
+      "url": "https://vercel.com/blog/workflow-sdk-5",
+      "title": "Workflow SDK 5 is now available - Vercel",
+      "summary": "Workflow SDK 5 is now available, offering several key improvements and new features.",
+      "tags": [
+        "workflow sdk",
+        "vercel",
+        "async python",
+        "programming",
+        "workflow",
+        "vercel function",
+        "vercel world",
+        "vercel function region"
+      ],
+      "score": 0.6374360173568371,
+      "scraped_at": "2026-11-21T09:37:58.809000+00:00"
+    },
+    {
+      "id": "6b0166e07cd2acc19094",
+      "url": "https://upstash.com/blog/rag-chatbot-for-instagram-with-upstash-workflow-and-hono",
+      "title": "RAG Chatbot for Instagram with Upstash Workflow and Hono | Upstash Blog",
+      "summary": "A RAG chatbot is a type of chatbot that uses Upstash Workflow and Hono to automate Instagram messaging without waiting for a response.",
+      "tags": [
+        "async python",
+        "programming",
+        "upstash",
+        "hono",
+        "instagram",
+        "chatbot",
+        "workflow",
+        "send-ig-message"
+      ],
+      "score": 0.6357292693249832,
+      "scraped_at": "2026-11-21T09:39:43.667000+00:00"
+    },
+    {
+      "id": "6afea3c625f29730638b",
+      "url": "https://upstash.com/blog/saas-subscription",
+      "title": "Build a Subscription Service for your NextJS & Prisma App with QStash | Upstash Blog",
+      "summary": "A NextJS and Prisma application provides a subscription service using Upstash Qstash, allowing users to pay a fee for a specified time interval. The application also includes features for managing user payments and CRON jobs to unsubscribe users when their subscription ends.",
+      "tags": [
+        "saas",
+        "nextjs",
+        "prisma",
+        "upstash",
+        "qstash",
+        "async python",
+        "programming"
+      ],
+      "score": 0.5501809761821003,
+      "scraped_at": "2026-11-19T07:22:45.957000+00:00"
+    },
+    {
+      "id": "6b001e732df0930fce9f",
+      "url": "https://planetscale.com/blog/building-planetscale-with-insights-agent",
+      "title": "Building PlanetScale with Insights Agent — PlanetScale",
+      "summary": "Insights Agent helps identify problematic queries and schema issues in databases, and provides a fix by opening a pull request. It was tested and used to improve the product.",
+      "tags": [
+        "planet-scale",
+        "insights agent",
+        "database",
+        "optimization",
+        "testing",
+        "product",
+        "launch",
+        "rails api"
+      ],
+      "score": 0.4093013819011414,
+      "scraped_at": "2026-11-20T10:18:27.053000+00:00"
+    },
+    {
+      "id": "6b05824a132bd6c50a32",
+      "url": "https://blog.cloudflare.com/one-year-later-1111-interns/",
+      "title": "One year later: the power of 1.1.1.1 interns | Cloudflare Blog",
+      "summary": "Cloudflare announces plans to hire 1,111 interns in 2026, a number inspired by the company's public DNS resolver, 1.1.1.1.",
+      "tags": [
+        "internship",
+        "career development",
+        "cloudflare",
+        "internship experience",
+        "internship program",
+        "career goals",
+        "internship solutions"
+      ],
+      "score": 0.29862722982608375,
+      "scraped_at": "2026-11-24T12:25:45.335000+00:00"
+    },
+    {
+      "id": "6b0580f00aaa5ce4e052",
+      "url": "https://upstash.com/blog/low-maintenance-reporting-infrastructure",
+      "title": "Low Maintenance Reporting Infrastructure using Athena, DynamoDB and Quicksight | Upstash Blog",
+      "summary": "Low Maintenance Reporting Infrastructure using Athena, DynamoDB and Quicksight",
+      "tags": [
+        "low maintenance reporting",
+        "atlas",
+        "aws",
+        "quicksight",
+        "dynamodb",
+        "athena",
+        "serverless",
+        "infrastructure"
+      ],
+      "score": 0.29749786665987926,
+      "scraped_at": "2026-11-24T12:19:59.365000+00:00"
+    },
+    {
+      "id": "6b0582851eb7d2a6f09c",
+      "url": "https://upstash.com/blog/netlify-graph-upstash",
+      "title": "Global Cache for Netlify Graph with Upstash Redis | Upstash Blog",
+      "summary": "Upstash Redis provides a global cache for Netlify Graph, allowing for faster API responses.",
+      "tags": [
+        "netlify graph",
+        "upstash redis",
+        "global cache",
+        "spotify",
+        "spotify api",
+        "netlify functions",
+        "redis",
+        "global database"
+      ],
+      "score": 0.2973726421354208,
+      "scraped_at": "2026-11-24T12:26:44.476000+00:00"
+    },
+    {
+      "id": "6b001db8acf95abbd1fe",
+      "url": "https://www.tigerdata.com/blog/tiger-lake-ga",
+      "title": "Tiger Lake GA: Sync Postgres to Apache Iceberg | Tiger Data | Tiger Data",
+      "summary": "Tiger Lake GA: Sync Postgres to Apache Iceberg | Tiger Data | Tiger Data",
+      "tags": [
+        "tiger lake",
+        "sync postgres",
+        "apache iceberg",
+        "tiger data",
+        "tiger cloud",
+        "postgres",
+        "timescaledb",
+        "hypertables"
+      ],
+      "score": 0.22645753238937924,
+      "scraped_at": "2026-11-20T10:15:20.561000+00:00"
+    }
+  ]
+}
