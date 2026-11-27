@@ -1,0 +1,172 @@
+{
+  "date": "2026-11-27",
+  "generated_at": "2026-11-27T14:30:33.982945+00:00",
+  "count": 10,
+  "items": [
+    {
+      "id": "6b0965f0a81cf1d678c5",
+      "url": "https://upstash.com/blog/next-auth-serverless-redis",
+      "title": "Next.js Authentication with NextAuth and Serverless Redis | Upstash Blog",
+      "summary": "NextAuth with Upstash Redis adapter for authentication and serverless Redis database",
+      "tags": [
+        "async python",
+        "nextauth",
+        "upstash",
+        "redis",
+        "serverless",
+        "authentication",
+        "database",
+        "nextauth-example-with-upstash-redis"
+      ],
+      "score": 0.7728637240944667,
+      "scraped_at": "2026-11-27T11:13:52.557000+00:00"
+    },
+    {
+      "id": "6b001cbe85955e940295",
+      "url": "https://upstash.com/blog/game-langchain-redis",
+      "title": "Would You Rather Game with LangChain, Redis, and the Query SDK | Upstash Blog",
+      "summary": "Create a 'Would You Rather' game using @upstash/query and Redis with LangChain",
+      "tags": [
+        "async python",
+        "programming",
+        "redis",
+        "langchain",
+        "upstash",
+        "query",
+        "game",
+        "would you rather"
+      ],
+      "score": 0.48064144502327255,
+      "scraped_at": "2026-11-20T10:11:09.916000+00:00"
+    },
+    {
+      "id": "6afecec692361f30c8ce",
+      "url": "https://upstash.com/blog/ahi",
+      "title": "Ahi: A Framework to Run Independent Agents | Upstash Blog",
+      "summary": "Ahi implements an agent server architecture, replacing traditional app servers with five primitives. It provides a framework for running independent agents in isolated containers.",
+      "tags": [
+        "agent server",
+        "architecture",
+        "framework",
+        "upstash",
+        "async python"
+      ],
+      "score": 0.4450817220917532,
+      "scraped_at": "2026-11-19T10:26:13.916000+00:00"
+    },
+    {
+      "id": "6b0583cdae6c588734b0",
+      "url": "https://upstash.com/blog/powering-oss-alternative-to-linktree",
+      "title": "Building an open-source alternative to LinkTree with Astro, Upstash and GitHub | Upstash Blog",
+      "summary": "itsmy.fyi is built with Upstash, Astro, GitHub, and Edgio to provide an open-source alternative to LinkTree.",
+      "tags": [
+        "async python",
+        "programming",
+        "oss",
+        "linktree",
+        "linktree alternative",
+        "upstash",
+        "astro",
+        "github"
+      ],
+      "score": 0.42378243502815,
+      "scraped_at": "2026-11-24T12:32:12.946000+00:00"
+    },
+    {
+      "id": "6b058045d2279fac3c24",
+      "url": "https://planetscale.com/blog/why-you-shouldnt-do-app-level-sharding",
+      "title": "Why you shouldn't do application-level sharding — PlanetScale",
+      "summary": "Application-level sharding is a flawed approach that can lead to issues with data consistency and coordination.",
+      "tags": [
+        "application-level sharding",
+        "sharding",
+        "planetscale",
+        "async python",
+        "programming"
+      ],
+      "score": 0.4193654119014923,
+      "scraped_at": "2026-11-24T12:17:09.097000+00:00"
+    },
+    {
+      "id": "6b0965bcc616b71500ef",
+      "url": "https://blog.cloudflare.com/deno-joins-cloudflare/",
+      "title": "Deno is joining Cloudflare | Cloudflare Blog",
+      "summary": "Deno team joins Cloudflare to simplify self-hosting Workers and Durable Objects.",
+      "tags": [
+        "deno",
+        "cloudflare",
+        "workers",
+        "durable objects",
+        "self-hosting",
+        "simplification",
+        "primitives",
+        "more places"
+      ],
+      "score": 0.29807055836214386,
+      "scraped_at": "2026-11-27T11:13:00.085000+00:00"
+    },
+    {
+      "id": "6b096113423795b02322",
+      "url": "https://upstash.com/blog/realtime-notifications",
+      "title": "Building Real-Time Notifications with Upstash Redis, Next.js Server Actions and Vercel | Upstash Blog",
+      "summary": "Building Real-Time Notifications with Upstash Redis, Next.js Server Actions and Vercel",
+      "tags": [
+        "real-time notifications",
+        "upstash redis",
+        "next.js server actions",
+        "vercel"
+      ],
+      "score": 0.29686382857451893,
+      "scraped_at": "2026-11-27T10:53:06.621000+00:00"
+    },
+    {
+      "id": "6b080f810206d820bf2b",
+      "url": "https://upstash.com/blog/edge-flags-beta",
+      "title": "Announcing Edge Flags | Upstash Blog",
+      "summary": "Edge Flags is a feature flag solution built to run at the edge using Upstash Redis and Next.js and Vercel.",
+      "tags": [
+        "edge flags",
+        "feature flag",
+        "redis",
+        "upstash",
+        "nextjs",
+        "vercel",
+        "github",
+        "console"
+      ],
+      "score": 0.27535095516069014,
+      "scraped_at": "2026-11-26T10:52:48.778000+00:00"
+    },
+    {
+      "id": "6b041d2825e499079c77",
+      "url": "https://upstash.com/blog/subagents-in-ai-sdk-v6",
+      "title": "Building Subagents in the Vercel AI SDK v6 | Upstash Blog",
+      "summary": "Building subagents in the Vercel AI SDK v6",
+      "tags": [
+        "ai",
+        "sdk",
+        "v6",
+        "subagents",
+        "tools",
+        "loop",
+        "agent",
+        "ai-sdk"
+      ],
+      "score": 0.2281620004323449,
+      "scraped_at": "2026-11-23T11:01:59.434000+00:00"
+    },
+    {
+      "id": "6b041976b79ac30c560d",
+      "url": "https://blog.cloudflare.com/author/jocelyn/",
+      "title": "Jocelyn Woolbright - Cloudflare Blog",
+      "summary": "Jocelyn Woolbright is a Cloudflare blog author.",
+      "tags": [
+        "cloudflare",
+        "author",
+        "jocelyn woolbright"
+      ],
+      "score": 0.22413075584189376,
+      "scraped_at": "2026-11-23T10:46:14.089000+00:00"
+    }
+  ]
+}
