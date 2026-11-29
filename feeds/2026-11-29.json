@@ -1,0 +1,181 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T13:53:37.564887+00:00",
+  "count": 10,
+  "items": [
+    {
+      "id": "6b0bfba083f00dbd5575",
+      "url": "https://upstash.com/start-redis",
+      "title": null,
+      "summary": "Zero-config Redis database for AI agents",
+      "tags": [
+        "redis",
+        "ai",
+        "agents",
+        "database",
+        "zero-config",
+        "ai-agent",
+        "redis-connection",
+        "agent-connection"
+      ],
+      "score": 0.539450171879213,
+      "scraped_at": "2026-11-29T10:17:03.674000+00:00"
+    },
+    {
+      "id": "6b0bfcefa4584fcb0185",
+      "url": "https://blog.cloudflare.com/d1-control-plane/",
+      "title": "Under the hood, off the hot path: how D1 scales to millions of databases | Cloudflare Blog",
+      "summary": "D1 scales to millions of databases by using a managed, serverless database based on SQLite, allowing for cost-effective creation and management of large databases.",
+      "tags": [
+        "d1",
+        "cloudflare",
+        "managed database",
+        "serverless",
+        "sqlite",
+        "databases",
+        "millions of databases",
+        "control plane"
+      ],
+      "score": 0.5393831598253402,
+      "scraped_at": "2026-11-29T10:22:38.822000+00:00"
+    },
+    {
+      "id": "6b080d491196725270a1",
+      "url": "https://incident.io/blog/the-side-quest-that-freed-10-of-our-database",
+      "title": "The side quest that freed 10% of our database | Blog | incident.io",
+      "summary": "Reduced database CPU time by 10% through optimization of Postgres query planner",
+      "tags": [
+        "async python",
+        "database",
+        "db",
+        "cpu",
+        "incident",
+        "incident.io",
+        "optimization",
+        "postgres"
+      ],
+      "score": 0.4182053277829393,
+      "scraped_at": "2026-11-26T10:43:20.235000+00:00"
+    },
+    {
+      "id": "6afecadb1257a14a67e2",
+      "url": "https://www.tigerdata.com/blog/we-built-three-memory-systems-most-expressive-wasnt-most-useful",
+      "title": "We built three memory systems. The most expressive one wasn’t the most useful. | Tiger Data",
+      "summary": "We built three memory systems for agents, but the most expressive one wasn't useful.",
+      "tags": [
+        "memory",
+        "agents",
+        "memory systems",
+        "expressiveness",
+        "usefulness",
+        "agent memory",
+        "tiger data",
+        "async python"
+      ],
+      "score": 0.39318761289442294,
+      "scraped_at": "2026-11-19T10:09:30.252000+00:00"
+    },
+    {
+      "id": "6afea18a362b41b6ebdf",
+      "url": "https://planetscale.com/blog/shard-groups-the-unit-of-co-location",
+      "title": "Shard design doesn't start from your tables — PlanetScale",
+      "summary": "Shard group design starts from queries, not tables. Identify key columns and group tables with those columns.",
+      "tags": [
+        "shard groups",
+        "database design",
+        "query patterns",
+        "table relationships",
+        "database optimization",
+        "sql indexing",
+        "planetscale",
+        "async python"
+      ],
+      "score": 0.3928786431618184,
+      "scraped_at": "2026-11-19T07:13:13.432000+00:00"
+    },
+    {
+      "id": "6afea3c625f29730638b",
+      "url": "https://upstash.com/blog/saas-subscription",
+      "title": "Build a Subscription Service for your NextJS & Prisma App with QStash | Upstash Blog",
+      "summary": "A NextJS and Prisma application provides a subscription service using Upstash Qstash, allowing users to pay a fee for a specified time interval. The application also includes features for managing user payments and CRON jobs to unsubscribe users when their subscription ends.",
+      "tags": [
+        "saas",
+        "nextjs",
+        "prisma",
+        "upstash",
+        "qstash",
+        "async python",
+        "programming"
+      ],
+      "score": 0.3889797633852365,
+      "scraped_at": "2026-11-19T07:22:45.957000+00:00"
+    },
+    {
+      "id": "6b0bfcfc6c22cc02c633",
+      "url": "https://upstash.com/blog/postgre-supabase-connector",
+      "title": "Streaming User Events from PostgreSQL (Supabase) to Serverless Kafka | Upstash Blog",
+      "summary": "Up until now, we streamed likes and comments of users from Supabase PostgreSQL to Serverless Kafka.",
+      "tags": [
+        "postgresql",
+        "supabase",
+        "kafka",
+        "serverless",
+        "streaming",
+        "data",
+        "kafkaconnectors"
+      ],
+      "score": 0.29852872495503274,
+      "scraped_at": "2026-11-29T10:22:51.598000+00:00"
+    },
+    {
+      "id": "6b0bfa3330f567da1c18",
+      "url": "https://blog.cloudflare.com/author/christian-endres/",
+      "title": "Christian Endres - Cloudflare Blog",
+      "summary": "Cloudflare outage impacted 55% of logs sent to customers",
+      "tags": [
+        "cloudflare",
+        "outage",
+        "log",
+        "customers",
+        "product",
+        "life-at-cloudflare"
+      ],
+      "score": 0.29697256145146733,
+      "scraped_at": "2026-11-29T10:10:58.365000+00:00"
+    },
+    {
+      "id": "6b0bff96a8354d77430a",
+      "url": "https://upstash.com/blog/degree-guru",
+      "title": "DegreeGuru: Build a RAG Chatbot using Vercel AI SDK, Langchain, Upstash Vector and OpenAI | Upstash Blog",
+      "summary": "DegreeGuru is a chatbot application utilizing Retrieval Augmented Generation (RAG) approach to answer questions, leveraging Upstash Vector as a retriever and OpenAI Large Language Model (LLM) for accuracy.",
+      "tags": [
+        "degreeguru",
+        "chatbot",
+        "vercel",
+        "ai",
+        "langchain",
+        "upstash",
+        "vector",
+        "llm"
+      ],
+      "score": 0.29660219263642296,
+      "scraped_at": "2026-11-29T10:33:57.807000+00:00"
+    },
+    {
+      "id": "6afecb44570c7975055b",
+      "url": "https://tailscale.com/blog/tailscale-at-university",
+      "title": "Tailscale for students: The network I wish I'd had at university",
+      "summary": "Tailscale simplifies university networking for students",
+      "tags": [
+        "tailscale",
+        "university",
+        "networking",
+        "private network",
+        "device management",
+        "security"
+      ],
+      "score": 0.2714510569677837,
+      "scraped_at": "2026-11-19T10:11:16.172000+00:00"
+    }
+  ]
+}
