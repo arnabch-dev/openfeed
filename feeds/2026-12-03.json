@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T04:27:57.538445+00:00",
+  "count": 10,
+  "items": [
+    {
+      "id": "6b10b79cb54003a8f066",
+      "url": "https://upstash.com/blog/serverless-kafka-launch",
+      "title": "Upstash Launches Serverless Kafka | Upstash Blog",
+      "summary": "Upstash launches Serverless Kafka, a pay-per-request model offering for fully managed Kafka clusters.",
+      "tags": [
+        "async python",
+        "programming",
+        "kafka",
+        "serverless",
+        "serverless kafka"
+      ],
+      "score": 0.7738761575172561,
+      "scraped_at": "2026-12-03T00:28:12.074000+00:00"
+    },
+    {
+      "id": "6b10b45258f5a01827e2",
+      "url": "https://tailscale.com/blog/tailscale-pam-aws-webinar",
+      "title": "How to set up Tailscale PAM for Amazon RDS and S3 access control",
+      "summary": "Configure Tailscale PAM for Amazon RDS and S3 access control",
+      "tags": [
+        "aws",
+        "tailscale",
+        "pam",
+        "rds",
+        "s3",
+        "access control",
+        "privilege management"
+      ],
+      "score": 0.5427105525561644,
+      "scraped_at": "2026-12-03T00:14:10.179000+00:00"
+    },
+    {
+      "id": "6b10b473eefccc899109",
+      "url": "https://planetscale.com/blog/what-would-postgres-do",
+      "title": "What would Postgres do? — PlanetScale",
+      "summary": "Postgres will handle user queries correctly, even if they are not ideal, as long as it is the correct answer. This is the only acceptable answer, regardless of statistics, protocol, or data topology. The only acceptable answer is what Postgres would do.",
+      "tags": [
+        "postgres",
+        "query planner",
+        "fuzzing",
+        "testing",
+        "database",
+        "query",
+        "results",
+        "error"
+      ],
+      "score": 0.5373441145121338,
+      "scraped_at": "2026-12-03T00:14:43.799000+00:00"
+    },
+    {
+      "id": "6b080d491196725270a1",
+      "url": "https://incident.io/blog/the-side-quest-that-freed-10-of-our-database",
+      "title": "The side quest that freed 10% of our database | Blog | incident.io",
+      "summary": "Reduced database CPU time by 10% through optimization of Postgres query planner",
+      "tags": [
+        "async python",
+        "database",
+        "db",
+        "cpu",
+        "incident",
+        "incident.io",
+        "optimization",
+        "postgres"
+      ],
+      "score": 0.5096246109908958,
+      "scraped_at": "2026-11-26T10:43:20.235000+00:00"
+    },
+    {
+      "id": "6b0bfba083f00dbd5575",
+      "url": "https://upstash.com/start-redis",
+      "title": null,
+      "summary": "Zero-config Redis database for AI agents",
+      "tags": [
+        "redis",
+        "ai",
+        "agents",
+        "database",
+        "zero-config",
+        "ai-agent",
+        "redis-connection",
+        "agent-connection"
+      ],
+      "score": 0.43849926624937974,
+      "scraped_at": "2026-11-29T10:17:03.674000+00:00"
+    },
+    {
+      "id": "6b10b8eb1677f7b2d7eb",
+      "url": "https://upstash.com/blog/vercel-edge-block",
+      "title": "Traffic Management for Next.js Apps Using Vercel Edge and Upstash Edge Flags | Upstash Blog",
+      "summary": "Upstash Edge Flags is used to manage traffic for Next.js apps on Vercel Edge, allowing for blocking of traffic based on country and user agent.",
+      "tags": [
+        "traffic management",
+        "next.js",
+        "vercel edge",
+        "upstash edge flags",
+        "middleware",
+        "vercel edge middleware",
+        "edge flags",
+        "block traffic"
+      ],
+      "score": 0.3,
+      "scraped_at": "2026-12-03T00:33:46.442000+00:00"
+    },
+    {
+      "id": "6b10b7cf35032028b16e",
+      "url": "https://blog.cloudflare.com/author/grant/",
+      "title": "Grant Bourzikas - Cloudflare Blog",
+      "summary": "Grant Bourzikas discusses latest cyber security trends, new products, and partnerships at Cloudflare.",
+      "tags": [
+        "cloudflare",
+        "security",
+        "trends",
+        "partnerships",
+        "products",
+        "cyber security",
+        "security week 2025"
+      ],
+      "score": 0.29860261637879365,
+      "scraped_at": "2026-12-03T00:29:02.331000+00:00"
+    },
+    {
+      "id": "6b10b7008f47ac34f693",
+      "url": "https://shopify.engineering/webmcp",
+      "title": "Shipping WebMCP tools for storefronts and Checkout (2026) - Shopify",
+      "summary": "Shopify WebMCP tools for storefronts and Checkout (2026)",
+      "tags": [
+        "webmcp",
+        "shopify",
+        "storefronts",
+        "tools",
+        "shopifyengineering"
+      ],
+      "score": 0.29858479452198416,
+      "scraped_at": "2026-12-03T00:25:35.739000+00:00"
+    },
+    {
+      "id": "6b0bfa3330f567da1c18",
+      "url": "https://blog.cloudflare.com/author/christian-endres/",
+      "title": "Christian Endres - Cloudflare Blog",
+      "summary": "Cloudflare outage impacted 55% of logs sent to customers",
+      "tags": [
+        "cloudflare",
+        "outage",
+        "log",
+        "customers",
+        "product",
+        "life-at-cloudflare"
+      ],
+      "score": 0.24104539360237412,
+      "scraped_at": "2026-11-29T10:10:58.365000+00:00"
+    },
+    {
+      "id": "6b096113423795b02322",
+      "url": "https://upstash.com/blog/realtime-notifications",
+      "title": "Building Real-Time Notifications with Upstash Redis, Next.js Server Actions and Vercel | Upstash Blog",
+      "summary": "Building Real-Time Notifications with Upstash Redis, Next.js Server Actions and Vercel",
+      "tags": [
+        "real-time notifications",
+        "upstash redis",
+        "next.js server actions",
+        "vercel"
+      ],
+      "score": 0.20992826571049258,
+      "scraped_at": "2026-11-27T10:53:06.621000+00:00"
+    }
+  ]
+}
