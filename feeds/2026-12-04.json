@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:39:40.159661+00:00",
+  "count": 10,
+  "items": [
+    {
+      "id": "6b122e2867ed1b92bda8",
+      "url": "https://incident.io/blog/runbooks-rot-your-agents-skills-will-too",
+      "title": "Runbooks rot. Your agent's skills will too. | Blog | incident.io",
+      "summary": "Runbooks rot: when agent skills are hindered by inefficiencies.",
+      "tags": [
+        "async python",
+        "incident management",
+        "agent skills",
+        "wiki",
+        "incident io",
+        "plugin",
+        "agentic platform",
+        "skills in your agent"
+      ],
+      "score": 0.7875000000000001,
+      "scraped_at": "2026-12-04T03:06:16.226000+00:00"
+    },
+    {
+      "id": "6b12304e9696c3e6d610",
+      "url": "https://upstash.com/blog/announcing-upstash-redis-python-sdk-v1-0-0",
+      "title": "Announcing Upstash Redis Python SDK v1.0.0 | Upstash Blog",
+      "summary": "upstash-redis python package v1.0.0 released",
+      "tags": [
+        "upstash-redis",
+        "python",
+        "redis",
+        "sdk",
+        "async python",
+        "serverless",
+        "lambda",
+        "cloud functions"
+      ],
+      "score": 0.7836057240103516,
+      "scraped_at": "2026-12-04T03:15:26.406000+00:00"
+    },
+    {
+      "id": "6b122e3d95751222c8b1",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "summary": "Tailscale v1.106 transition to post-quantum key exchange",
+      "tags": [
+        "tailscale",
+        "pqc",
+        "key exchange",
+        "post-quantum",
+        "tailscale v1.106",
+        "post-quantum key exchange",
+        "async python"
+      ],
+      "score": 0.7828223159209442,
+      "scraped_at": "2026-12-04T03:06:37.422000+00:00"
+    },
+    {
+      "id": "6b1232e38d150277e83e",
+      "url": "https://upstash.com/blog/upstash-redis-sdk-v1",
+      "title": "Announcing Upstash Redis SDK v1.0.0 | Upstash Blog",
+      "summary": "Upstash Redis SDK v1.0.0 released, compatible with redis v6.2, with new commands and extensions.",
+      "tags": [
+        "async python",
+        "redis",
+        "upstash",
+        "redis-sdk",
+        "v1.0.0",
+        "github"
+      ],
+      "score": 0.7768161045115297,
+      "scraped_at": "2026-12-04T03:26:26.929000+00:00"
+    },
+    {
+      "id": "6b058045d2279fac3c24",
+      "url": "https://planetscale.com/blog/why-you-shouldnt-do-app-level-sharding",
+      "title": "Why you shouldn't do application-level sharding — PlanetScale",
+      "summary": "Application-level sharding is a flawed approach that can lead to issues with data consistency and coordination.",
+      "tags": [
+        "application-level sharding",
+        "sharding",
+        "planetscale",
+        "async python",
+        "programming"
+      ],
+      "score": 0.4150869087102368,
+      "scraped_at": "2026-11-24T12:17:09.097000+00:00"
+    },
+    {
+      "id": "6b122fa73f61d3caefcd",
+      "url": "https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography",
+      "title": "Vercel’s response to the NSA guidance on post-quantum cryptography",
+      "summary": "Vercel's response to the NSA guidance on post-quantum cryptography, emphasizing its already deployed protections and commitment to industry-wide movement.",
+      "tags": [
+        "vercel",
+        "nsa",
+        "post-quantum cryptography",
+        "tls",
+        "post-quantum key exchange",
+        "workloads",
+        "runtime",
+        "tls 1.3"
+      ],
+      "score": 0.301049473873236,
+      "scraped_at": "2026-12-04T03:12:39.052000+00:00"
+    },
+    {
+      "id": "6b1231254e47419b3211",
+      "url": "https://vercel.com/blog/ai-sdk-7-1",
+      "title": "AI SDK 7.1 is now available - Vercel",
+      "summary": "AI SDK 7.1 now available, adds control and durability across 9 categories",
+      "tags": [
+        "ai sdk",
+        "vercel",
+        "ai",
+        "machine learning",
+        "ai development",
+        "ai tools",
+        "ai software",
+        "ai development tools"
+      ],
+      "score": 0.30005238191008127,
+      "scraped_at": "2026-12-04T03:19:00.837000+00:00"
+    },
+    {
+      "id": "6b12316a68c531316388",
+      "url": "https://blog.cloudflare.com/author/jeremy-hartman/",
+      "title": "Jeremy Hartman - Cloudflare Blog",
+      "summary": "Jeremy Hartman is the author of Cloudflare's blog.",
+      "tags": [
+        "jeremy hartman",
+        "cloudflare",
+        "author"
+      ],
+      "score": 0.29550826660522117,
+      "scraped_at": "2026-12-04T03:20:10.237000+00:00"
+    },
+    {
+      "id": "6b10b56b2ac1c7e27385",
+      "url": "https://shopify.engineering/bfcm-skate-game",
+      "title": "Inside Shopify’s 2026 BFCM skate game - Shopify",
+      "summary": "Shopify built skate park around BFCM globe, created multiplayer browser game within 20 MB.",
+      "tags": [
+        "shopify",
+        "bfcm",
+        "skate",
+        "globe",
+        "engineering",
+        "developers",
+        "flow"
+      ],
+      "score": 0.2785084133254878,
+      "scraped_at": "2026-12-03T00:18:50.316000+00:00"
+    },
+    {
+      "id": "6afed0686c5a08263a33",
+      "url": "https://planetscale.com/blog/author/rohit",
+      "title": "Posts by Rohit Nayak — PlanetScale",
+      "summary": "Vitess team announces sharded Postgres support",
+      "tags": [
+        "vitess",
+        "sharded postgres",
+        "postgresql",
+        "database",
+        "tech news"
+      ],
+      "score": 0.20272181115580284,
+      "scraped_at": "2026-11-19T10:33:11.602000+00:00"
+    }
+  ]
+}
