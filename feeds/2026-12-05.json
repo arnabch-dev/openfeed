@@ -1,0 +1,180 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T13:55:55.047647+00:00",
+  "count": 10,
+  "items": [
+    {
+      "id": "6b13e8831efdab22158e",
+      "url": "https://upstash.com/blog/drizzle-integration",
+      "title": "Caching Drizzle Queries with Upstash Redis | Upstash Blog",
+      "summary": "Upstash Redis x Drizzle caching improves SQL performance by checking Redis for cached results and using Lua scripts and hash data structure to optimize the integration.",
+      "tags": [
+        "async python",
+        "drizzle integration",
+        "redis",
+        "drizzle",
+        "orm",
+        "caching",
+        "sql performance",
+        "drizzle caching"
+      ],
+      "score": 0.7856982649786362,
+      "scraped_at": "2026-12-05T10:33:38.954000+00:00"
+    },
+    {
+      "id": "6b10b79cb54003a8f066",
+      "url": "https://upstash.com/blog/serverless-kafka-launch",
+      "title": "Upstash Launches Serverless Kafka | Upstash Blog",
+      "summary": "Upstash launches Serverless Kafka, a pay-per-request model offering for fully managed Kafka clusters.",
+      "tags": [
+        "async python",
+        "programming",
+        "kafka",
+        "serverless",
+        "serverless kafka"
+      ],
+      "score": 0.4490991596284302,
+      "scraped_at": "2026-12-03T00:28:12.074000+00:00"
+    },
+    {
+      "id": "6b0965f0a81cf1d678c5",
+      "url": "https://upstash.com/blog/next-auth-serverless-redis",
+      "title": "Next.js Authentication with NextAuth and Serverless Redis | Upstash Blog",
+      "summary": "NextAuth with Upstash Redis adapter for authentication and serverless Redis database",
+      "tags": [
+        "async python",
+        "nextauth",
+        "upstash",
+        "redis",
+        "serverless",
+        "authentication",
+        "database",
+        "nextauth-example-with-upstash-redis"
+      ],
+      "score": 0.44389364425209804,
+      "scraped_at": "2026-11-27T11:13:52.557000+00:00"
+    },
+    {
+      "id": "6b06c357c65073927803",
+      "url": "https://upstash.com/blog/rag-chatbot-upstash-openai-clerk-nextjs",
+      "title": "Build a RAG Chatbot with Upstash, OpenAI, Clerk, and Next.js | Upstash Blog",
+      "summary": "Build a RAG Chatbot with Upstash, OpenAI, Clerk, and Next.js",
+      "tags": [
+        "async python",
+        "programming",
+        "career coach",
+        "upstash",
+        "openai",
+        "clerk",
+        "nextjs",
+        "rag chat"
+      ],
+      "score": 0.3908137016632758,
+      "scraped_at": "2026-11-25T11:15:35.188000+00:00"
+    },
+    {
+      "id": "6b041946ca7c8e595e46",
+      "url": "https://upstash.com/blog/realtime-ai-sdk",
+      "title": "Resumable AI SDK v5 Streams with Upstash Realtime | Upstash Blog",
+      "summary": "Resumable AI SDK v5 streams with Upstash Realtime",
+      "tags": [
+        "async python",
+        "realtime ai",
+        "upstash",
+        "upstash realtime",
+        "ai sdk",
+        "resumable streams",
+        "realtime streams",
+        "upstash blog"
+      ],
+      "score": 0.34031953368131057,
+      "scraped_at": "2026-11-23T10:45:26.214000+00:00"
+    },
+    {
+      "id": "6b10b45258f5a01827e2",
+      "url": "https://tailscale.com/blog/tailscale-pam-aws-webinar",
+      "title": "How to set up Tailscale PAM for Amazon RDS and S3 access control",
+      "summary": "Configure Tailscale PAM for Amazon RDS and S3 access control",
+      "tags": [
+        "aws",
+        "tailscale",
+        "pam",
+        "rds",
+        "s3",
+        "access control",
+        "privilege management"
+      ],
+      "score": 0.3145333667298284,
+      "scraped_at": "2026-12-03T00:14:10.179000+00:00"
+    },
+    {
+      "id": "6b13e8fec61348f7f047",
+      "url": "https://shopify.engineering/option-standardization",
+      "title": "Product option standardization: Making product choices clear to AI (2026) - Shopify",
+      "summary": "Shopify uses Large Language Models (LLMs) to reconcile product options and recover missing choices for AI shopping agents. This enables cross-store product groups to have a coherent set of choices, making it easier for buyers and AI agents to compare products and select the version they need.",
+      "tags": [
+        "product option standardization",
+        "shopify",
+        "ai shopping",
+        "llms",
+        "product groups",
+        "coherent set of choices",
+        "meaningful differences",
+        "equivalent options"
+      ],
+      "score": 0.2992839290734479,
+      "scraped_at": "2026-12-05T10:35:41.885000+00:00"
+    },
+    {
+      "id": "6b1233fd2aeab7df6a84",
+      "url": "https://blog.cloudflare.com/author/trishna/",
+      "title": "Trishna - Cloudflare Blog",
+      "summary": "Cloudflare strengthens its commitment to cybersecurity by joining CISA's 'Secure by Design' pledge, enhancing vulnerability disclosure policy and launching a VIP bug bounty program.",
+      "tags": [
+        "cloudflare",
+        "trishna",
+        "life-at-cloudflare",
+        "cybersecurity",
+        "cisa",
+        "secure-by-design",
+        "bug-bounty",
+        "vulnerability-disclosure"
+      ],
+      "score": 0.27912125053594433,
+      "scraped_at": "2026-12-04T03:31:08.957000+00:00"
+    },
+    {
+      "id": "6b122efb7d2bf1411bc5",
+      "url": "https://upstash.com/blog/implementing-upstash-kafka-with-cloudflare-workers",
+      "title": "Handling Billions of LLM Logs with Upstash Kafka and Cloudflare Workers | Upstash Blog",
+      "summary": "Upstash Kafka enables efficient log processing for billions of LLM logs",
+      "tags": [
+        "kafka",
+        "log processing",
+        "llm",
+        "ai",
+        "cloudflare workers",
+        "serverless architecture"
+      ],
+      "score": 0.2785936629583601,
+      "scraped_at": "2026-12-04T03:09:47.281000+00:00"
+    },
+    {
+      "id": "6b10ba75f190ac9a99e6",
+      "url": "https://blog.cloudflare.com/obsessive-inference-optimization/",
+      "title": "Cutting our inference bill by 68% by being obsessive about optimization | Cloudflare Blog",
+      "summary": "Cloudflare's obsessive optimization efforts have led to a significant cost increase, with a review doubling in price. The company has also introduced new models and increased effort required, resulting in higher costs. Fewer calls and fewer dollars are now the norm. Solutions and pricing have also changed. What else has changed since our last post? ",
+      "tags": [
+        "cloudflare",
+        "optimization",
+        "cost increase",
+        "review",
+        "models",
+        "effort",
+        "solutions"
+      ],
+      "score": 0.25993054904790747,
+      "scraped_at": "2026-12-03T00:40:21.149000+00:00"
+    }
+  ]
+}
